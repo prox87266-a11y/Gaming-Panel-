@@ -1,0 +1,28 @@
+
+<div class="box" id="login">
+<h1>🔥 GAMING PANEL</h1>
+<p>Enter Your Free Fire Details</p>
+
+<input id="ffname" placeholder="Free Fire ID Name">
+<input id="ffuid" placeholder="Free Fire UID">
+
+<button onclick="openPanel()">OPEN PANEL</button>
+<p id="msg"></p>
+</div>
+
+<script>
+function openPanel(){
+ const name = document.getElementById("ffname").value.trim();
+ const uid = document.getElementById("ffuid").value.trim();
+
+ if(!name || !uid){
+  document.getElementById("msg").innerText =
+  "Please enter FF Name and UID";
+  return;
+ }
+
+ document.getElementById("login").style.display="none";
+ document.getElementById("dashboard").style.display="block";
+ document.getElementById("player").innerText=name;
+}
+</script>
